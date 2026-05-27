@@ -1,0 +1,38 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# MATLAB autosaves and temporary files
+*.asv
+*.m~
+*.autosave
+
+# MATLAB caches, reports, and generated folders
+slprj/
+sccprj/
+codegen/
+html/
+reports/
+
+# MATLAB compiled/generated binaries
+*.mex*
+*.p
+*.mlappinstall
+*.mltbx
+
+# Runtime outputs and logs
+*.log
+*.tmp
+*.bak
+*.fig
+*.mat
+*.csv
+*.xlsx
+
+# Local environment/config
+.vscode/
+.idea/
